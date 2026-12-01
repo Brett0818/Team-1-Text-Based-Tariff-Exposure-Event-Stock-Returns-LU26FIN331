@@ -70,6 +70,23 @@ EST_START, EST_END = -260, -11
 MIN_EST_OBS = 200
 VOL_WINDOW = 60              # pre-event volatility: daily returns over days -60..-1
 
+# ----------------------------------------------------------------------------
+# PRIMARY OUTCOME (v0c, decided Nov 30, 2026, BEFORE any full-sample results; see specs_tried.md)
+#   On Apr 3-4 SPY fell ~10.8%, so a market-model CAR moves ~1.1 pp per 0.1 of beta error
+#   (instructor audit, finding A2). We therefore use a Vasicek (1973) shrunk beta:
+#       beta_V = w * beta_OLS + (1 - w) * prior_mean,   w = prior_var / (prior_var + se(beta_OLS)^2)
+#   Noisy betas (large standard error) are pulled harder toward the prior.
+#   prior_mean = 1 (the value-weighted market beta; does not depend on which firms are sampled)
+#   prior_var  = cross-sectional variance of OLS betas minus the average se^2 (the part of the
+#                spread that is real, not estimation noise), floored at VASICEK_MIN_PRIOR_VAR.
+#   Robustness (always reported next to the primary): raw OLS market-model CAR (car_*) and
+#   market-adjusted return (mktadj_*, stock minus SPY).
+# ----------------------------------------------------------------------------
+VASICEK_PRIOR_MEAN = 1.0
+VASICEK_MIN_PRIOR_VAR = 0.01
+PRIMARY_CAR = "vcar_0_1"     # Vasicek market-model CAR, Apr 3-4
+ROBUSTNESS_CARS = ["car_0_1", "mktadj_0_1"]
+
 # Event windows (inclusive, trading days). car_0_1 = Apr 3-4 is the main test.
 CAR_WINDOWS = {
     "car_0_1": (0, 1),       # main: Apr 3 - Apr 4
