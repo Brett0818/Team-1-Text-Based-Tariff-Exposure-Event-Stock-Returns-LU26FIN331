@@ -66,11 +66,11 @@ We test whether **firm-level tariff and import exposure, measured from each firm
 
 **Real rows from v0** (`outputs/final_dataset.csv`, selected columns)
 
-| ticker | ff12_industry | filing_date | tariff_score | import_score | beta | car_0_1 | mktadj_0_1 |
+| ticker | ff12_industry | filing_date | tariff_score | import_score | beta | vcar_0_1 | mktadj_0_1 |
 |---|---|---|---:|---:|---:|---:|---:|
-| NKE | Manuf | 2024-07-25 | 5.66 | 9.82 | 0.55 | −5.3% | −0.7% |
-| BBY | Shops | 2025-03-19 | 4.25 | 1.50 | 0.71 | −13.0% | −9.9% |
-| AAPL | BusEq | 2024-11-01 | 0.71 | 3.18 | 0.97 | −6.2% | −5.8% |
+| NKE | Manuf | 2024-07-25 | 5.66 | 9.82 | 0.55 | −5.1% | −0.7% |
+| BBY | Shops | 2025-03-19 | 4.25 | 1.50 | 0.71 | −12.9% | −9.9% |
+| AAPL | BusEq | 2024-11-01 | 0.71 | 2.83 | 0.97 | −6.2% | −5.8% |
 | MSFT | BusEq | 2024-07-30 | 0.61 | 0.81 | 1.12 | +6.3% | +4.9% |
 
 **Raw inputs**

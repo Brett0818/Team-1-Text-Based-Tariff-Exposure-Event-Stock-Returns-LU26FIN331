@@ -61,7 +61,14 @@ Responds to instructor audit findings A2, A3 and A4. **Decided before any full-s
 
 **Known limitation (disclose in the README threats section):** on the 10 hand-picked v0 firms, the cross-sectional beta spread is very wide, so shrinkage weights are close to 1 and Vasicek CARs will be close to the OLS ones. Shrinkage should matter more on the full S&P 500. Shrinkage fixes the *noise* part of the disagreement. It will **not** reconcile TSLA, whose high beta is precisely estimated: TSLA fell less than a beta-2.7 stock "should" on a −11% day. Firms whose sign still differs between the primary and market-adjusted measures will be listed in the results.
 
-**Results:** *(fill in after the run: number of firms, Vasicek prior variance, OLS and Vasicek beta ranges, the 3×3 correlation of vcar_0_1 / car_0_1 / mktadj_0_1, and the firms that still flip sign. All are printed in `04_event_car.ipynb`, "Checks" cell)*
+**Results** (run Dec 1, 2026, 05:35 UTC, Colab, `python run_all.py` from a fresh clone with the pinned `requirements.txt`; all six notebooks ran, and every hand check passed):
+- **10 of 10 firms.** Beta standard errors 0.07 (MSFT) to 0.26 (TSLA). Shrinkage weights 0.89 (TSLA) to 0.99 (MSFT): shrinkage is mild, as expected with this wide 10-firm spread.
+- **Betas:** OLS −0.14 to 2.73 → Vasicek −0.13 to 2.54. TSLA 2.73 → 2.54; JNJ −0.144 → −0.132.
+- **CAR[0,+1] correlations:** Vasicek vs OLS 0.998; Vasicek vs market-adjusted 0.36; OLS vs market-adjusted 0.31.
+- **Sign still differs (Vasicek vs market-adjusted):** TSLA (+11.3% vs −5.1%), JNJ (−2.8% vs +9.5%), TGT (−2.3% vs +1.4%).
+- **Correlation of tariff_score with CAR[0,+1]:** Vasicek −0.38, OLS −0.38, market-adjusted −0.17 (n = 10).
+- **Main test** (`outputs/regression_table.csv`, Vasicek outcome): score only b = −2.8 pp per SD (HC1 SE 2.0, p = 0.16); score + FF12 b = −3.0 pp (SE 2.9, p = 0.30), adjusted R² −0.06 vs 0.00 for industry alone (3 residual df). Model (4) can't be estimated on 10 firms. **Not a result.**
+- **Scoring changes:** AAPL's `import_score` falls from 3.18 to 2.83 once patent phrases are removed. The supply-side China score differs sharply from the raw count: AAPL 6.72 → 1.06, COST 2.35 → 0, so raw China mentions were mostly sales and store lists.
 
 ---
 

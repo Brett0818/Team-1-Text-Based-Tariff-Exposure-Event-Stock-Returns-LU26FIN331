@@ -18,6 +18,7 @@ We are late on both responses (the CP2 response was due Nov 21) and say so plain
 - **v0b's results line filled in:** 10 firms; OLS betas −0.14 to 2.73; market-model vs. market-adjusted CAR[0,+1] correlation 0.31; TSLA and JNJ flip sign.
 - **Code:** `04_event_car` computes beta standard errors, Vasicek betas, all three CARs, a comparison table, a list of sign disagreements, and a hand check rebuilding every `vcar_0_1` from the OLS CAR.
 - **Why not the alternatives:** industry-adjusted returns subtract the industry-wide tariff hit we want to measure and duplicate the FF12 fixed effects in the main test (kept as planned robustness). Blume ignores each beta's precision. Market-adjusted forces β = 1. We did not pick the measure with the strongest v0 correlation (that would have been the OLS model, −0.38).
+- **Rerun results** (`specs_tried.md`, v0c Results): Vasicek betas −0.13 to 2.54 (OLS −0.14 to 2.73); Vasicek vs. market-adjusted CAR correlation 0.36 (OLS vs. market-adjusted 0.31); sign still differs for TSLA, JNJ and TGT.
 - **Disclosed** (README threat 1; `specs_tried.md` v0c): on 10 firms the cross-sectional beta spread is wide, so shrinkage is mild. Shrinkage removes beta noise, not true beta differences, and TSLA remains benchmark-sensitive.
 
 ## A3 · Make sure the score measures import exposure; test it against industry: **partly fixed**, rest disclosed
@@ -25,6 +26,7 @@ We are late on both responses (the CP2 response was due Nov 21) and say so plain
 - **Fixed:** new `china_supply_score`, which counts China mentions only when a sourcing word is within 150 characters. The old `china_score` is kept for comparison.
 - **Fixed:** `filed_after_election` (10-K filed on or after Nov 5, 2024) is built in `05` and is a control in regression model (4).
 - **Fixed:** the industry test is pre-registered and coded in `06_regressions`: CAR ~ C(ff12) against CAR ~ z(score) + C(ff12), with HC1 SEs, on all three outcomes. Output: `outputs/regression_table.csv`; it is also shown in the dashboard.
+- **What it showed on v0:** supply-side China counts differ sharply from raw counts (AAPL 6.72 → 1.06; COST 2.35 → 0), which confirms the audit's point. Main test on 10 firms: b = −3.0 pp per SD with FF12 effects, p = 0.30. Not a result.
 - **Not done, disclosed:** we did not restrict counts to Item 1A/Item 7. We used the supply-context rule instead. Hand labels for 20 firms are not done yet (`specs_tried.md`, "Planned"). The LLM score with name masking is not started.
 
 ## A4 · Reproducibility and data details: **fixed**
@@ -35,7 +37,6 @@ We are late on both responses (the CP2 response was due Nov 21) and say so plain
 ## A5 · The v0 sample was picked on expected exposure: **disclosed**; full sample is the next step
 - The pilot remains 10 hand-picked firms, and every chart and table says it is not evidence (dashboard banner, README threat 5, the slides).
 - Plan: S&P 500 members as of March 2025 from a pinned Wikipedia revision, with CIKs from the same table, logging delisted and renamed firms instead of dropping them.
-- *(Update this section if the full-sample run lands before the presentation.)*
 
 ## B1 · No v1, no code or output changes since Checkpoint 2: **partly fixed**
 - Code, outputs and documentation all changed in the final-fixes PR (A1–A4 above).
