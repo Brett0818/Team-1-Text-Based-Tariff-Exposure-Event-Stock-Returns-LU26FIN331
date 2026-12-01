@@ -25,10 +25,13 @@ SCORES = {
     "China mention score": "china_score",
 }
 WINDOWS = {
-    "CAR [0,+1]: Apr 3–4 (main)": "car_0_1",
-    "CAR [−1,+1]: Apr 2–4": "car_m1_1",
-    "CAR [0,+3]: Apr 3–8 (before the pause)": "car_0_3",
-    "Market-adjusted [0,+1]: Apr 3–4": "mktadj_0_1",
+    "CAR [0,+1]: Apr 3–4, Vasicek beta (primary)": "vcar_0_1",
+    "CAR [−1,+1]: Apr 2–4, Vasicek beta": "vcar_m1_1",
+    "CAR [0,+3]: Apr 3–8, Vasicek beta (before the pause)": "vcar_0_3",
+    "CAR [0,+1]: Apr 3–4, OLS beta (robustness)": "car_0_1",
+    "CAR [−1,+1]: Apr 2–4, OLS beta": "car_m1_1",
+    "CAR [0,+3]: Apr 3–8, OLS beta": "car_0_3",
+    "Market-adjusted [0,+1]: Apr 3–4 (robustness)": "mktadj_0_1",
 }
 FF12_NAMES = {
     "NoDur": "Consumer nondurables", "Durbl": "Consumer durables", "Manuf": "Manufacturing",
@@ -70,7 +73,7 @@ with tab_intro:
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Firms in sample", len(df))
     c2.metric("Event day 0", "Apr 3, 2025")
-    c3.metric("Average CAR, Apr 3–4", f"{df['car_0_1'].mean() * 100:.1f}%")
+    c3.metric("Average CAR, Apr 3–4", f"{df['vcar_0_1'].mean() * 100:.1f}%")
     c4.metric("10-Ks filed before", "Apr 2, 2025")
 
     st.subheader("The question")
@@ -109,7 +112,13 @@ with tab_method:
                 "*Section 301 / 232*. The plain word *duty* is excluded, so *fiduciary duty* doesn't count.")
     st.subheader("Event study")
     st.latex(r"R_{i,t}=\alpha_i+\beta_i R_{SPY,t}+\varepsilon_{i,t}\quad\text{(estimated on trading days }-260\text{ to }-11,\ \approx 1\text{ year)}")
-    st.latex(r"CAR_i[0,+1]=\sum_{t=0}^{1}\big(R_{i,t}-\hat\alpha_i-\hat\beta_i R_{SPY,t}\big)")
+    st.latex(r"\hat\beta^V_i=w_i\hat\beta_i+(1-w_i)\cdot 1,\qquad w_i=\frac{\sigma^2_\beta}{\sigma^2_\beta+se(\hat\beta_i)^2}")
+    st.latex(r"CAR_i[0,+1]=\sum_{t=0}^{1}\big(R_{i,t}-\hat\alpha^V_i-\hat\beta^V_i R_{SPY,t}\big)")
+    st.markdown(
+        "**Primary outcome: Vasicek shrunk beta.** SPY fell about 10.8% on Apr 3–4, so an error of 0.1 in beta "
+        "moves a firm's CAR by about 1.1 pp. Each beta is pulled toward 1 in proportion to its estimation noise. "
+        "The OLS-beta CAR and the market-adjusted return (stock minus SPY) are reported as robustness checks."
+    )
     st.markdown(
         "**Timing:** the announcement came after the close on Apr 2, so **day 0 = Apr 3**. The 90-day pause "
         "came midday on Apr 9 (day +4), so no window goes past Apr 8.\n\n"
@@ -164,7 +173,7 @@ with tab_results:
 
     if ar is not None:
         st.subheader("Average cumulative abnormal return around the announcement")
-        st.caption("Firms split at the sample median of the selected exposure measure. Day 0 = Apr 3, 2025.")
+        st.caption("Firms split at the sample median of the selected exposure measure. Abnormal returns use the Vasicek beta (primary). Day 0 = Apr 3, 2025.")
         med = d[xcol].median() if len(d) else np.nan
         grp = d.assign(group=np.where(d[xcol] > med, "Above-median exposure", "Below-median exposure"))[["ticker", "group"]]
         a = ar.merge(grp, on="ticker", how="inner")
@@ -191,8 +200,9 @@ with tab_results:
 with tab_explore:
     st.subheader("One row per firm (from `outputs/final_dataset.csv`)")
     show = df[["ticker", "company", "industry", "filing_date", "market_cap_musd", "word_count",
-               "tariff_score", "import_score", "china_score", "car_0_1", "car_m1_1", "car_0_3", "beta"]].copy()
-    for c in ["car_0_1", "car_m1_1", "car_0_3"]:
+               "tariff_score", "import_score", "china_score", "vcar_0_1", "car_0_1", "mktadj_0_1", "car_0_3",
+               "beta", "beta_vasicek"]].copy()
+    for c in ["vcar_0_1", "car_0_1", "mktadj_0_1", "car_0_3"]:
         show[c] = show[c] * 100
     st.dataframe(show, width="stretch", hide_index=True, column_config={
         "market_cap_musd": st.column_config.NumberColumn("Market cap ($M)", format="%,.0f"),
@@ -200,10 +210,12 @@ with tab_explore:
         "tariff_score": st.column_config.NumberColumn("Tariff score", format="%.2f"),
         "import_score": st.column_config.NumberColumn("Import score", format="%.2f"),
         "china_score": st.column_config.NumberColumn("China score", format="%.2f"),
-        "car_0_1": st.column_config.NumberColumn("CAR Apr 3–4 (%)", format="%.2f"),
-        "car_m1_1": st.column_config.NumberColumn("CAR Apr 2–4 (%)", format="%.2f"),
-        "car_0_3": st.column_config.NumberColumn("CAR Apr 3–8 (%)", format="%.2f"),
-        "beta": st.column_config.NumberColumn("Beta", format="%.2f"),
+        "vcar_0_1": st.column_config.NumberColumn("CAR Apr 3–4, Vasicek (%)", format="%.2f"),
+        "car_0_1": st.column_config.NumberColumn("CAR Apr 3–4, OLS (%)", format="%.2f"),
+        "mktadj_0_1": st.column_config.NumberColumn("Market-adj. Apr 3–4 (%)", format="%.2f"),
+        "car_0_3": st.column_config.NumberColumn("CAR Apr 3–8, OLS (%)", format="%.2f"),
+        "beta": st.column_config.NumberColumn("Beta (OLS)", format="%.2f"),
+        "beta_vasicek": st.column_config.NumberColumn("Beta (Vasicek)", format="%.2f"),
         "filing_date": "10-K filed",
     })
     st.download_button("Download the dataset (CSV)", df.to_csv(index=False), "final_dataset.csv", "text/csv")

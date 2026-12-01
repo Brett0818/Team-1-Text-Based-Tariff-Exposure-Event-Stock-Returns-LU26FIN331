@@ -2,7 +2,7 @@
 
 Every specification we have run, including the ones we changed or dropped. The newest run is at the bottom. Settings live in `code/config.py`. Each "run" means `python run_all.py` from scratch.
 
-**Count so far:** 2 runs (v0a, v0b). The exposure measure has 1 version (keyword dictionary v1). There are 3 event windows plus 1 market-adjusted check. None of these choices was made by looking at which one gave a "better" correlation.
+**Count so far:** 3 runs (v0a, v0b, v0c). The exposure measure has 1 version (keyword dictionary v1). There are 3 event windows, each measured 3 ways: Vasicek market model (primary since v0c), OLS market model, and market-adjusted. None of these choices was made by looking at which one gave a "better" correlation.
 
 ---
 
@@ -31,7 +31,32 @@ Every specification we have run, including the ones we changed or dropped. The n
 | Estimation window −260 to −11 (≈ 1 year), minimum 200 obs | About 6 months of daily data gave noisy betas. About one year is the standard event-study choice. Decided from the betas' plausibility, **not** from the CAR results |
 | `PRICE_START` moved to 2023-10-01 | Enough history for the longer window |
 
-**Results:** *(fill in after the run: number of firms, the range of betas, and the correlation between market-model and market-adjusted CAR)*
+**Results** (from the committed `data/processed/event_car.csv`; the instructor's independent recomputation matches exactly):
+- **10 of 10 firms** made it (the XOM override worked). 250 estimation days each.
+- **OLS betas range from −0.14 (JNJ) to 2.73 (TSLA).** The longer window did **not** fix the two outliers (v0a: JNJ −0.14, TSLA 2.94). Beta standard errors are 0.07–0.26 (audit A2).
+- **Correlation between market-model and market-adjusted CAR[0,+1]: 0.31.** SPY returned −10.78% over Apr 3–4, so each 0.1 of beta error moves a CAR by ~1.1 pp. Two firms flip sign: TSLA +13.3% market-model vs −5.1% market-adjusted; JNJ −2.9% vs +9.5%.
+- Correlation of tariff_score with CAR[0,+1]: −0.38 on the market-model CAR, −0.17 on the market-adjusted CAR (n = 10). **Not a result.** Recorded only to show that the benchmark choice moves the answer more than the exposure score does. This is why v0c fixes the primary outcome before the full run.
+
+## v0c: choose the primary outcome before the full sample (Nov 30, 2026)
+
+Response to instructor audit finding A2. **Decided before any full-sample (S&P 500) results exist.** The choice is based on the estimation problem, not on which measure gives a stronger correlation. (On v0 the OLS market model gives the "stronger" −0.38. We did not pick it.)
+
+| Change | Why |
+|---|---|
+| **Primary outcome = Vasicek shrunk-beta market-model CAR** (`vcar_0_1`, plus `vcar_m1_1` and `vcar_0_3`) | On a −10.8% market day, beta estimation error goes straight into the CAR. Vasicek (1973) pulls each beta toward 1 in proportion to its standard error, so noisy betas are corrected most and precise ones are left alone. It keeps the market model's logic: low-beta firms *should* fall less on a crash day |
+| Prior mean = 1; prior variance = cross-sectional variance of OLS betas minus the average se², floored at 0.01 (`code/config.py`) | 1 is the market's own beta and doesn't depend on which firms are in the sample. Subtracting the average se² keeps only the "real" spread of betas, not the estimation noise |
+| Added `beta_se`, `vasicek_w`, `beta_vasicek`, `alpha_vasicek` to `event_car.csv`; daily AR paths now use the Vasicek beta | Transparency; the dashboard shows the primary outcome |
+| **Robustness, always reported next to the primary:** OLS market-model CAR (`car_*`) and market-adjusted return (`mktadj_*`) in `outputs/car_measure_comparison.csv` and the final table | So a reader can see how much the benchmark matters |
+| New hand check (04): rebuild every `vcar_0_1` from the OLS CAR using CAR^V = CAR^OLS + (β − β^V)·ΣR_m + (α − α^V)·days | An independent route to the same number |
+
+**Options considered and not chosen as primary**
+- *Industry-adjusted return* (firm minus its FF12/FF49 portfolio): it subtracts the industry-wide tariff hit, which is part of what we want to measure (e.g., retailers falling together). Our main test already includes `C(ff12)` fixed effects, so it would remove industry variation twice. **Kept as a planned robustness check**, together with the A3 industry-only regression.
+- *Blume adjustment* (0.67β + 0.33): it shrinks every beta by the same rule, whatever its precision. Vasicek uses each beta's standard error.
+- *Market-adjusted as primary*: it forces β = 1 for everyone, so on a −11% day a low-beta firm like JNJ shows a large "abnormal" gain just from being defensive. Kept as robustness.
+
+**Known limitation (disclose in the README threats section):** on the 10 hand-picked v0 firms, the cross-sectional beta spread is very wide, so shrinkage weights are close to 1 and Vasicek CARs will be close to the OLS ones. Shrinkage should matter more on the full S&P 500. Shrinkage fixes the *noise* part of the disagreement. It will **not** reconcile TSLA, whose high beta is precisely estimated: TSLA fell less than a beta-2.7 stock "should" on a −11% day. Firms whose sign still differs between the primary and market-adjusted measures will be listed in the results.
+
+**Results:** *(fill in after the run: number of firms, Vasicek prior variance, OLS and Vasicek beta ranges, the 3×3 correlation of vcar_0_1 / car_0_1 / mktadj_0_1, and the firms that still flip sign. All are printed in `04_event_car.ipynb`, "Checks" cell)*
 
 ---
 
