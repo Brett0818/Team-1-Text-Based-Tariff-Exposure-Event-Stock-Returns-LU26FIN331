@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent
 FINAL_CSV = ROOT / "outputs" / "final_dataset.csv"
 AR_CSV = ROOT / "data" / "processed" / "daily_abnormal_returns.csv"
 LOG_CSV = ROOT / "outputs" / "sample_log.csv"
+REG_CSV = ROOT / "outputs" / "regression_table.csv"
 
 # Colors (validated categorical slots 1-2; neutral gray for reference lines)
 BLUE, ORANGE, GRAY = "#2a78d6", "#eb6834", "#8a8984"
@@ -23,6 +24,7 @@ SCORES = {
     "Tariff exposure score": "tariff_score",
     "Import dependency score": "import_score",
     "China mention score": "china_score",
+    "China supply-side score": "china_supply_score",
 }
 WINDOWS = {
     "CAR [0,+1]: Apr 3–4, Vasicek beta (primary)": "vcar_0_1",
@@ -63,8 +65,12 @@ df, ar, log = load()
 # ---------------------------------------------------------------- header
 st.title("Who lost on Liberation Day?")
 st.markdown("##### Firm-level tariff exposure measured from 10-K text, and the stock market's reaction to the April 2, 2025 tariff announcement")
-st.warning(f"**v0 pilot: {len(df)} hand-picked firms.** This version shows that the pipeline works end to end. "
-           "The charts are not evidence for or against the hypothesis. The full S&P 500 sample comes in v1.")
+if len(df) < 50:
+    st.warning(f"**v0 pilot: {len(df)} hand-picked firms.** This version shows that the pipeline works end to end. "
+               "The charts are not evidence for or against the hypothesis. The full S&P 500 sample is the next step.")
+else:
+    st.info(f"**Sample: {len(df)} S&P 500 members as of March 2025** that have a 10-K filed before Apr 2, 2025 "
+            "and complete prices. The sample log in *Explore the data* lists every member that is missing, and why.")
 
 tab_intro, tab_method, tab_results, tab_explore = st.tabs(["Overview", "Method", "Results", "Explore the data"])
 
@@ -125,9 +131,8 @@ with tab_method:
         "**Industry:** Fama-French 12 industries from SEC SIC codes. GICS is proprietary, and Yahoo's sector "
         "labels are current, not as of 2025."
     )
-    st.subheader("Planned for v1")
-    st.markdown("- S&P 500 members **as of March 2025** (avoids survivorship bias)\n"
-                "- Regression: CAR on exposure score **with industry fixed effects**\n"
+    st.subheader("Next steps")
+    st.markdown("- S&P 500 members **as of March 2025** (avoids survivorship bias), if not already shown above\n"
                 "- An LLM-based exposure score with a written rubric, checked by hand against the keyword score\n"
                 "- Second event: the Apr 9 pause. Do the same firms bounce back?")
 
@@ -195,6 +200,21 @@ with tab_results:
             st.plotly_chart(fig2, width="stretch")
         else:
             st.info("Need firms on both sides of the median to draw this chart.")
+
+    if REG_CSV.exists():
+        st.subheader("Does the exposure score beat industry alone?")
+        st.caption("OLS with HC1 robust standard errors. b = change in CAR (percentage points) for a one-SD higher "
+                   "tariff score. Primary outcome: Vasicek CAR, Apr 3–4. Model specs: code/06_regressions.ipynb.")
+        reg = pd.read_csv(REG_CSV)
+        out_names = {"vcar_0_1": "Vasicek CAR (primary)", "car_0_1": "OLS market-model CAR", "mktadj_0_1": "Market-adjusted"}
+        reg["outcome"] = reg["outcome"].map(out_names).fillna(reg["outcome"])
+        cols = [c for c in ["outcome", "model", "n", "b_score_pp_per_sd", "se_hc1", "p_value", "adj_r2", "note"] if c in reg]
+        st.dataframe(reg[cols], hide_index=True, width="stretch", column_config={
+            "b_score_pp_per_sd": st.column_config.NumberColumn("b (pp per SD)", format="%.2f"),
+            "se_hc1": st.column_config.NumberColumn("Robust SE", format="%.2f"),
+            "p_value": st.column_config.NumberColumn("p-value", format="%.3f"),
+            "adj_r2": st.column_config.NumberColumn("Adj. R²", format="%.2f"),
+        })
 
 # ---------------------------------------------------------------- explore
 with tab_explore:
