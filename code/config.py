@@ -38,9 +38,30 @@ SEC_HEADERS = {"User-Agent": f"Lehigh FIN331 Team1 research {SEC_EMAIL}"}
 #   Expected high: consumer goods imported from Asia (AAPL, NKE, BBY, TGT, COST)
 #   Expected mixed: manufacturers (CAT, TSLA)
 #   Expected low: software, pharma, energy (MSFT, JNJ, XOM)
-# The full sample (Checkpoint 3) will be S&P 500 members AS OF MARCH 2025.
 # ----------------------------------------------------------------------------
-TICKERS = ["AAPL", "NKE", "BBY", "TGT", "COST", "CAT", "TSLA", "MSFT", "JNJ", "XOM"]
+V0_TICKERS = ["AAPL", "NKE", "BBY", "TGT", "COST", "CAT", "TSLA", "MSFT", "JNJ", "XOM"]
+
+# ----------------------------------------------------------------------------
+# SAMPLE: "sp500" (v1, the full sample) or "v0" (the 10-firm pilot).
+#   sp500 = S&P 500 members as of March 31, 2025, from a PINNED Wikipedia revision (audit A5),
+#   built by code/00_build_sample.ipynb. Its CIK column gives point-in-time SEC IDs, so we do not
+#   rely on SEC's CURRENT ticker list (which maps some tickers to newer registrants, e.g. XOM).
+#   Tickers use "-" for share classes (BRK.B -> BRK-B), as SEC and Yahoo do.
+# ----------------------------------------------------------------------------
+SAMPLE = os.environ.get("SAMPLE", "sp500")
+SP500_WIKI_REVID = 1283349047          # "List of S&P 500 companies", saved 2025-03-31 23:44 UTC
+SP500_CSV = Path(__file__).resolve().parent.parent / "data" / "processed" / "sp500_constituents_2025-03.csv"
+
+if SAMPLE == "sp500" and SP500_CSV.exists():
+    import csv as _csv
+    with open(SP500_CSV, newline="") as _f:
+        _rows = list(_csv.DictReader(_f))
+    TICKERS = [r["ticker"] for r in _rows]
+    PIT_CIK = {r["ticker"]: r["cik"] for r in _rows}
+    PIT_CIK_SOURCE = f"Wikipedia S&P 500 list, revision {SP500_WIKI_REVID} (2025-03-31)"
+else:                                  # v0 pilot (also used by 00_build_sample before the list exists)
+    TICKERS = V0_TICKERS
+    PIT_CIK, PIT_CIK_SOURCE = {}, ""
 MARKET = "SPY"  # benchmark for the market model
 
 # Point-in-time CIK fixes. SEC's ticker->CIK list is CURRENT, so a ticker can now point to a

@@ -2,7 +2,7 @@
 
 Every specification we have run, including the ones we changed or dropped. The newest run is at the bottom. Settings live in `code/config.py`. Each "run" means `python run_all.py` from scratch.
 
-**Count so far:** 3 runs (v0a, v0b, v0c). The exposure measure has 2 versions (keyword dictionary v1; v2 in v0c removes patent boilerplate and adds a supply-side China score). There are 3 event windows, each measured 3 ways: Vasicek market model (primary since v0c), OLS market model, and market-adjusted. None of these choices was made by looking at which one gave a "better" correlation.
+**Count so far:** 4 runs (v0a, v0b, v0c, v1). The exposure measure has 2 versions (keyword dictionary v1; v2 in v0c removes patent boilerplate and adds a supply-side China score). There are 3 event windows, each measured 3 ways: Vasicek market model (primary since v0c), OLS market model, and market-adjusted. None of these choices was made by looking at which one gave a "better" correlation.
 
 ---
 
@@ -72,8 +72,21 @@ Responds to instructor audit findings A2, A3 and A4. **Decided before any full-s
 
 ---
 
+## v1: full sample (Dec 1, 2026; logged before the run)
+
+| Setting | Value |
+|---|---|
+| Sample | S&P 500 members as of 2025-03-31: Wikipedia "List of S&P 500 companies", **revision 1283349047**, saved 2025-03-31 23:44 UTC (503 share classes). Built by `code/00_build_sample.ipynb` |
+| Ticker → CIK | The CIK column of that same revision (point-in-time); SEC's current list is used only if a ticker lacks one. `CIK_OVERRIDES` (XOM) kept |
+| Tickers | "." → "-" for share classes (BRK.B → BRK-B), as SEC and Yahoo use |
+| Everything else | Unchanged from v0c: same 10-K rule, keyword dictionary v2, estimation window, Vasicek primary outcome, main test in `06_regressions` |
+| Dropped firms | Logged with a reason in `outputs/sample_log.csv`, not silently removed (no 10-K before the cutoff, no Yahoo prices, < 200 estimation days, or a missing event-day return) |
+
+**Known limitation, stated before the run:** Yahoo often has no prices for firms delisted after April 2025 (mostly acquisitions). They will show up in the sample log as "no price data", so the final sample under-represents acquired firms. A reused ticker could also return a different company's prices.
+
+**Results:** *(fill in after the run)*
+
 ## Planned, not yet run
-- Full sample: S&P 500 members as of March 2025 (pinned Wikipedia revision), with CIKs from the same source (A5).
 - Hand-label 20 firms high / medium / low from the snippets **before** the full run, and report the score's agreement with the labels (A3).
 - LLM exposure score with a written rubric, on name-masked text; compare it with the keyword score on the hand-labeled sample.
 - Industry-adjusted returns (firm minus its FF12 portfolio) as an extra robustness outcome.
