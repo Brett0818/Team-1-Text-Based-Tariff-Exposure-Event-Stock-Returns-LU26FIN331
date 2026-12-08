@@ -80,6 +80,24 @@ MARKET = "SPY"  # benchmark for the market model
 CIK_OVERRIDES = {"XOM": "0000034088"}
 
 # ----------------------------------------------------------------------------
+# Data-quality rules (v1b, Dec 8, 2026). Added AFTER the v1 full-sample run because of
+# problems found in its output; logged in specs_tried.md. None of them looks at CARs or scores.
+# ----------------------------------------------------------------------------
+# Price series that are not the firm's own 2023-2025 history. Dropped in 04 and logged.
+PRICE_EXCLUSIONS = {
+    "PARA": "Yahoo's PARA series is not Paramount Global's own history (v1: implied market cap "
+            "$142 trillion, 11.7% daily pre-event volatility; ticker likely changed after the 2025 "
+            "Paramount-Skydance merger)",
+}
+# The S&P 500 list has two share classes for some firms (GOOGL/GOOG, FOXA/FOX, NWSA/NWS): same 10-K,
+# same score, nearly the same returns, so counting both overstates n. Keep ONE class per CIK, the one
+# with the higher median daily dollar volume over the estimation window. Applied in 04.
+ONE_CLASS_PER_CIK = True
+# Plausibility screen: 05 stops with an error if any firm breaks it.
+MAX_MARKET_CAP_MUSD = 5_000_000   # $5 trillion, above any US firm in April 2025
+MAX_PRE_EVENT_VOL = 0.10          # 10% daily return SD over days -60..-1
+
+# ----------------------------------------------------------------------------
 # Event timing
 #   "Liberation Day" tariffs were announced Wed Apr 2, 2025 AFTER the close.
 #   So the first trading day that could react is Thu Apr 3, 2025 = day 0.

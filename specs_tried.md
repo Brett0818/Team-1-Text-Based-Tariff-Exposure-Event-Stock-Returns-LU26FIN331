@@ -2,7 +2,7 @@
 
 Every specification we have run, including the ones we changed or dropped. The newest run is at the bottom. Settings live in `code/config.py`. Each "run" means `python run_all.py` from scratch.
 
-**Count so far:** 4 runs (v0a, v0b, v0c, v1). The exposure measure has 2 versions (keyword dictionary v1; v2 in v0c removes patent boilerplate and adds a supply-side China score). There are 3 event windows, each measured 3 ways: Vasicek market model (primary since v0c), OLS market model, and market-adjusted. None of these choices was made by looking at which one gave a "better" correlation.
+**Count so far:** 4 runs (v0a, v0b, v0c, v1); v1b is logged below and not yet run. The exposure measure has 2 versions (keyword dictionary v1; v2 in v0c removes patent boilerplate and adds a supply-side China score). There are 3 event windows, each measured 3 ways: Vasicek market model (primary since v0c), OLS market model, and market-adjusted. None of these choices was made by looking at which one gave a "better" correlation.
 
 ---
 
@@ -84,13 +84,7 @@ Responds to instructor audit findings A2, A3 and A4. **Decided before any full-s
 
 **Known limitation, stated before the run:** Yahoo often has no prices for firms delisted after April 2025 (mostly acquisitions). They will show up in the sample log as "no price data", so the final sample under-represents acquired firms. A reused ticker could also return a different company's prices.
 
-**Results:** *(fill in after the run)*
-
-## Planned, not yet run
-- Hand-label 20 firms high / medium / low from the snippets **before** the full run, and report the score's agreement with the labels (A3).
-- LLM exposure score with a written rubric, on name-masked text; compare it with the keyword score on the hand-labeled sample.
-- Industry-adjusted returns (firm minus its FF12 portfolio) as an extra robustness outcome.
-- Second event: the Apr 9, 2025 pause.
+**Results:** see *v1 results* below.
 
 ## v1 results: full S&P 500 sample (Dec 8, 2026)
 
@@ -119,3 +113,26 @@ Industry alone (model 1) explains 26% of the cross-section of `vcar_0_1`. Correl
 - **The market-adjusted measure shows nothing**, so even the small score-only estimate depends on the beta adjustment.
 
 **Process note (not a specification).** An earlier Colab attempt the same night ran on the 10 pilot firms: `config.py` silently fell back to `V0_TICKERS` because `data/processed/sp500_constituents_2025-03.csv` did not exist yet. Its output was discarded. `config.py` now raises an error in that case (`00_build_sample` sets `BUILDING_SAMPLE=1` so it can still run first), and an unknown `SAMPLE` value is also an error. The per-notebook timeout in `run_all.py` went from 1800 s to 7200 s for the ~500-firm downloads.
+
+## v1b: data-quality fixes after v1 (Dec 8, 2026; logged before the rerun)
+
+Problems found in the v1 output (not in its regression results). None of these rules uses CARs or tariff scores. Settings in `code/config.py`.
+
+| Change | Why |
+|---|---|
+| `PRICE_EXCLUSIONS = {"PARA": ...}`: drop PARA in `04_event_car`, logged in `sample_log.csv` | Yahoo's PARA series is not Paramount Global's own history: v1 implied a $142 trillion market cap and 11.7% daily pre-event volatility (next highest: SMCI 7.3%). Its CAR and market-cap control were wrong |
+| `ONE_CLASS_PER_CIK`: keep one share class per firm (the higher median dollar volume over the estimation window), in `04_event_car` | v1 counted GOOGL/GOOG, FOXA/FOX and NWSA/NWS as six firms: same 10-K, same score, nearly the same returns, so n and the precision of the estimates were overstated |
+| `02_download_prices` retries missing tickers one at a time, without threads, in up to 3 rounds | 20 firms had no prices in v1. Some are still listed (e.g. BK, AVB, EQR, TECH), so at least part of the loss looks like download failures (yfinance's "database is locked" error), not delistings |
+| `05_build_dataset` stops with an error if market cap > $5 trillion or pre-event daily volatility > 10% | So a bad price or share series can't silently reach the regressions again |
+
+**Expected sample:** 500 distinct firms in the list, minus PARA, minus firms Yahoo still can't serve. Every drop is logged with a reason in `outputs/sample_log.csv`.
+
+**Results:** *(fill in after the rerun: n, which of the 20 v1 drops were recovered, and the main-test table in the same format as v1)*
+
+---
+
+## Planned, not yet run
+- Hand-label 20 firms high / medium / low from the snippets and report the score's agreement with the labels (A3). **Not done before the full run, as originally planned:** v1 was run first. The labels must still be made from the snippets alone, without looking at the firms' CARs.
+- LLM exposure score with a written rubric, on name-masked text; compare it with the keyword score on the hand-labeled sample.
+- Industry-adjusted returns (firm minus its FF12 portfolio) as an extra robustness outcome.
+- Second event: the Apr 9, 2025 pause.
