@@ -72,7 +72,7 @@ Responds to instructor audit findings A2, A3 and A4. **Decided before any full-s
 
 ---
 
-## v1: full sample (Dec 1, 2026; logged before the run)
+## v1: full sample (Dec 1, 2026; logged before the run in commit e8b0d0b, authored Dec 1 and re-committed Dec 8, still before the run)
 
 | Setting | Value |
 |---|---|
@@ -145,7 +145,7 @@ Problems found in the v1 output (not in its regression results). None of these r
 
 Industry alone (model 1) explains 27% of the cross-section of `vcar_0_1`. Correlation of tariff_score with the outcome: 0.110 (vcar), 0.116 (OLS CAR), −0.003 (market-adjusted).
 
-**Reading:** the same as v1. The data fixes moved every coefficient by 0.03 pp or less. The score is only significant without industry controls; within industries there is no evidence of a firm-level tariff-exposure effect, and the market-adjusted measure shows nothing at all.
+**Reading:** the same as v1. The data fixes moved every coefficient by 0.03 pp or less. The score is only significant without industry controls; within industries there is no evidence of a firm-level tariff-exposure effect, and the market-adjusted measure shows nothing at all. The 95% confidence interval for the primary model (3) runs from −0.19 to +0.76 pp per SD of tariff_score (model 4: −0.24 to +0.70), so the data rule out a negative within-industry effect larger than about 0.2 pp per SD and a positive one larger than about 0.8 pp.
 
 ---
 
