@@ -1,0 +1,504 @@
+ticker,wiki_symbol,security,gics_sector,gics_sub_industry,date_added,cik,source_url,downloaded_at_utc
+MMM,MMM,3M,Industrials,Industrial Conglomerates,1957-03-04,0000066740,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AOS,AOS,A. O. Smith,Industrials,Building Products,2017-07-26,0000091142,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ABT,ABT,Abbott Laboratories,Health Care,Health Care Equipment,1957-03-04,0000001800,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ABBV,ABBV,AbbVie,Health Care,Biotechnology,2012-12-31,0001551152,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ACN,ACN,Accenture,Information Technology,IT Consulting & Other Services,2011-07-06,0001467373,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ADBE,ADBE,Adobe Inc.,Information Technology,Application Software,1997-05-05,0000796343,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AMD,AMD,Advanced Micro Devices,Information Technology,Semiconductors,2017-03-20,0000002488,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AES,AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,1998-10-02,0000874761,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AFL,AFL,Aflac,Financials,Life & Health Insurance,1999-05-28,0000004977,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+A,A,Agilent Technologies,Health Care,Life Sciences Tools & Services,2000-06-05,0001090872,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+APD,APD,Air Products,Materials,Industrial Gases,1985-04-30,0000002969,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ABNB,ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2023-09-18,0001559720,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AKAM,AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,2007-07-12,0001086222,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ALB,ALB,Albemarle Corporation,Materials,Specialty Chemicals,2016-07-01,0000915913,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ARE,ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,2017-03-20,0001035443,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ALGN,ALGN,Align Technology,Health Care,Health Care Supplies,2017-06-19,0001097149,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ALLE,ALLE,Allegion,Industrials,Building Products,2013-12-02,0001579241,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LNT,LNT,Alliant Energy,Utilities,Electric Utilities,2016-07-01,0000352541,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ALL,ALL,Allstate,Financials,Property & Casualty Insurance,1995-07-13,0000899051,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GOOGL,GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,2014-04-03,0001652044,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GOOG,GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,2006-04-03,0001652044,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MO,MO,Altria,Consumer Staples,Tobacco,1957-03-04,0000764180,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AMZN,AMZN,Amazon,Consumer Discretionary,Broadline Retail,2005-11-18,0001018724,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AMCR,AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,2019-06-07,0001748790,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AEE,AEE,Ameren,Utilities,Multi-Utilities,1991-09-19,0001002910,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AEP,AEP,American Electric Power,Utilities,Electric Utilities,1957-03-04,0000004904,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AXP,AXP,American Express,Financials,Consumer Finance,1976-06-30,0000004962,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AIG,AIG,American International Group,Financials,Multi-line Insurance,1980-03-31,0000005272,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AMT,AMT,American Tower,Real Estate,Telecom Tower REITs,2007-11-19,0001053507,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AWK,AWK,American Water Works,Utilities,Water Utilities,2016-03-04,0001410636,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AMP,AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks,2005-10-03,0000820027,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AME,AME,Ametek,Industrials,Electrical Components & Equipment,2013-09-23,0001037868,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AMGN,AMGN,Amgen,Health Care,Biotechnology,1992-01-02,0000318154,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+APH,APH,Amphenol,Information Technology,Electronic Components,2008-09-30,0000820313,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ADI,ADI,Analog Devices,Information Technology,Semiconductors,1999-10-12,0000006281,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ANSS,ANSS,Ansys,Information Technology,Application Software,2017-06-19,0001013462,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AON,AON,Aon plc,Financials,Insurance Brokers,1996-04-23,0000315293,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+APA,APA,APA Corporation,Energy,Oil & Gas Exploration & Production,1997-07-28,0001841666,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+APO,APO,Apollo Global Management,Financials,Asset Management & Custody Banks,2024-12-23,0001858681,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AAPL,AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",1982-11-30,0000320193,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AMAT,AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,1995-03-16,0000006951,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+APTV,APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,2012-12-24,0001521332,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ACGL,ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,2022-11-01,0000947484,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ADM,ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,1957-03-04,0000007084,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ANET,ANET,Arista Networks,Information Technology,Communications Equipment,2018-08-28,0001596532,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AJG,AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,2016-05-31,0000354190,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AIZ,AIZ,Assurant,Financials,Multi-line Insurance,2007-04-10,0001267238,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+T,T,AT&T,Communication Services,Integrated Telecommunication Services,1983-11-30,0000732717,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ATO,ATO,Atmos Energy,Utilities,Gas Utilities,2019-02-15,0000731802,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ADSK,ADSK,Autodesk,Information Technology,Application Software,1989-12-01,0000769397,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ADP,ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,1981-03-31,0000008670,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AZO,AZO,AutoZone,Consumer Discretionary,Automotive Retail,1997-01-02,0000866787,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AVB,AVB,AvalonBay Communities,Real Estate,Multi-Family Residential REITs,2007-01-10,0000915912,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AVY,AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,1987-12-31,0000008818,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AXON,AXON,Axon Enterprise,Industrials,Aerospace & Defense,2023-05-04,0001069183,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BKR,BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,2017-07-07,0001701605,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BALL,BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",1984-10-31,0000009389,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BAC,BAC,Bank of America,Financials,Diversified Banks,1976-06-30,0000070858,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BAX,BAX,Baxter International,Health Care,Health Care Equipment,1972-09-30,0000010456,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BDX,BDX,Becton Dickinson,Health Care,Health Care Equipment,1972-09-30,0000010795,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BRK-B,BRK.B,Berkshire Hathaway,Financials,Multi-Sector Holdings,2010-02-16,0001067983,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BBY,BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,1999-06-29,0000764478,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TECH,TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,2021-08-30,0000842023,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BIIB,BIIB,Biogen,Health Care,Biotechnology,2003-11-13,0000875045,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BLK,BLK,BlackRock,Financials,Asset Management & Custody Banks,2011-04-04,0002012383,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BX,BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,2023-09-18,0001393818,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BK,BK,BNY Mellon,Financials,Asset Management & Custody Banks,1995-03-31,0001390777,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BA,BA,Boeing,Industrials,Aerospace & Defense,1957-03-04,0000012927,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BKNG,BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2009-11-06,0001075531,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BSX,BSX,Boston Scientific,Health Care,Health Care Equipment,1995-02-24,0000885725,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BMY,BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,1957-03-04,0000014272,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+AVGO,AVGO,Broadcom,Information Technology,Semiconductors,2014-05-08,0001730168,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BR,BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,2018-06-18,0001383312,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BRO,BRO,Brown & Brown,Financials,Insurance Brokers,2021-09-20,0000079282,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BF-B,BF.B,Brown–Forman,Consumer Staples,Distillers & Vintners,1982-10-31,0000014693,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BLDR,BLDR,Builders FirstSource,Industrials,Building Products,2023-12-18,0001316835,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BG,BG,Bunge Global,Consumer Staples,Agricultural Products & Services,2023-03-15,0001996862,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BXP,BXP,"BXP, Inc.",Real Estate,Office REITs,2006-04-03,0001037540,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CHRW,CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,2007-03-02,0001043277,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CDNS,CDNS,Cadence Design Systems,Information Technology,Application Software,2017-09-18,0000813672,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CZR,CZR,Caesars Entertainment,Consumer Discretionary,Casinos & Gaming,2021-03-22,0001590895,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CPT,CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,2022-04-04,0000906345,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CPB,CPB,Campbell's Company (The),Consumer Staples,Packaged Foods & Meats,1957-03-04,0000016732,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+COF,COF,Capital One,Financials,Consumer Finance,1998-07-01,0000927628,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CAH,CAH,Cardinal Health,Health Care,Health Care Distributors,1997-05-27,0000721371,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KMX,KMX,CarMax,Consumer Discretionary,Automotive Retail,2010-06-28,0001170010,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CCL,CCL,Carnival,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1998-12-22,0000815097,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CARR,CARR,Carrier Global,Industrials,Building Products,2020-04-03,0001783180,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CAT,CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,1957-03-04,0000018230,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CBOE,CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data,2017-03-01,0001374310,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CBRE,CBRE,CBRE Group,Real Estate,Real Estate Services,2006-11-10,0001138118,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CDW,CDW,CDW Corporation,Information Technology,Technology Distributors,2019-09-23,0001402057,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+COR,COR,Cencora,Health Care,Health Care Distributors,2001-08-30,0001140859,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CNC,CNC,Centene Corporation,Health Care,Managed Health Care,2016-03-30,0001071739,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CNP,CNP,CenterPoint Energy,Utilities,Multi-Utilities,1985-07-31,0001130310,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CF,CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,2008-08-27,0001324404,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CRL,CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,2021-05-14,0001100682,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SCHW,SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,1997-06-02,0000316709,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CHTR,CHTR,Charter Communications,Communication Services,Cable & Satellite,2016-09-08,0001091667,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CVX,CVX,Chevron Corporation,Energy,Integrated Oil & Gas,1957-03-04,0000093410,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CMG,CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,2011-04-28,0001058090,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CB,CB,Chubb Limited,Financials,Property & Casualty Insurance,2010-07-15,0000896159,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CHD,CHD,Church & Dwight,Consumer Staples,Household Products,2015-12-29,0000313927,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CI,CI,Cigna,Health Care,Health Care Services,1976-06-30,0001739940,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CINF,CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,1997-12-18,0000020286,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CTAS,CTAS,Cintas,Industrials,Diversified Support Services,2001-03-01,0000723254,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CSCO,CSCO,Cisco,Information Technology,Communications Equipment,1993-12-01,0000858877,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+C,C,Citigroup,Financials,Diversified Banks,1988-05-31,0000831001,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CFG,CFG,Citizens Financial Group,Financials,Regional Banks,2016-01-29,0000759944,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CLX,CLX,Clorox,Consumer Staples,Household Products,1969-03-31,0000021076,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CME,CME,CME Group,Financials,Financial Exchanges & Data,2006-08-11,0001156375,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CMS,CMS,CMS Energy,Utilities,Multi-Utilities,1957-03-04,0000811156,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KO,KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1957-03-04,0000021344,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CTSH,CTSH,Cognizant,Information Technology,IT Consulting & Other Services,2006-11-17,0001058290,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CL,CL,Colgate-Palmolive,Consumer Staples,Household Products,1957-03-04,0000021665,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CMCSA,CMCSA,Comcast,Communication Services,Cable & Satellite,2002-11-19,0001166691,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CAG,CAG,Conagra Brands,Consumer Staples,Packaged Foods & Meats,1983-08-31,0000023217,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+COP,COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,1957-03-04,0001163165,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ED,ED,Consolidated Edison,Utilities,Multi-Utilities,1957-03-04,0001047862,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+STZ,STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,2005-07-01,0000016918,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CEG,CEG,Constellation Energy,Utilities,Electric Utilities,2022-02-02,0001868275,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+COO,COO,Cooper Companies (The),Health Care,Health Care Supplies,2016-09-23,0000711404,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CPRT,CPRT,Copart,Industrials,Diversified Support Services,2018-07-02,0000900075,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GLW,GLW,Corning Inc.,Information Technology,Electronic Components,1995-02-27,0000024741,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CPAY,CPAY,Corpay,Financials,Transaction & Payment Processing Services,2018-06-20,0001175454,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CTVA,CTVA,Corteva,Materials,Fertilizers & Agricultural Chemicals,2019-06-03,0001755672,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CSGP,CSGP,CoStar Group,Real Estate,Real Estate Services,2022-09-19,0001057352,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+COST,COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,1993-10-01,0000909832,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CTRA,CTRA,Coterra,Energy,Oil & Gas Exploration & Production,2008-06-23,0000858470,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CRWD,CRWD,CrowdStrike,Information Technology,Systems Software,2024-06-24,0001535527,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CCI,CCI,Crown Castle,Real Estate,Telecom Tower REITs,2012-03-14,0001051470,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CSX,CSX,CSX Corporation,Industrials,Rail Transportation,1957-03-04,0000277948,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CMI,CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,1965-03-31,0000026172,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CVS,CVS,CVS Health,Health Care,Health Care Services,1957-03-04,0000064803,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DHR,DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,1998-11-18,0000313616,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DRI,DRI,Darden Restaurants,Consumer Discretionary,Restaurants,1995-05-31,0000940944,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DVA,DVA,DaVita,Health Care,Health Care Services,2008-07-31,0000927066,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DAY,DAY,Dayforce,Industrials,Human Resource & Employment Services,2021-09-20,0001725057,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DECK,DECK,Deckers Brands,Consumer Discretionary,Footwear,2024-03-18,0000910521,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DE,DE,Deere & Company,Industrials,Agricultural & Farm Machinery,1957-03-04,0000315189,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DELL,DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",2024-09-23,0001571996,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DAL,DAL,Delta Air Lines,Industrials,Passenger Airlines,2013-09-11,0000027904,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DVN,DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,2000-08-30,0001090012,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DXCM,DXCM,Dexcom,Health Care,Health Care Equipment,2020-05-12,0001093557,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FANG,FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,2018-12-03,0001539838,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DLR,DLR,Digital Realty,Real Estate,Data Center REITs,2016-05-18,0001297996,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DFS,DFS,Discover Financial,Financials,Consumer Finance,2007-07-02,0001393612,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DG,DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,2012-12-03,0000029534,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DLTR,DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,2011-12-19,0000935703,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+D,D,Dominion Energy,Utilities,Multi-Utilities,2016-11-30,0000715957,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DPZ,DPZ,Domino's,Consumer Discretionary,Restaurants,2020-05-12,0001286681,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DASH,DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,2025-03-24,0001792789,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DOV,DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,1985-10-31,0000029905,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DOW,DOW,Dow Inc.,Materials,Commodity Chemicals,2019-04-01,0001751788,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DHI,DHI,D. R. Horton,Consumer Discretionary,Homebuilding,2005-06-22,0000882184,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DTE,DTE,DTE Energy,Utilities,Multi-Utilities,1957-03-04,0000936340,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DUK,DUK,Duke Energy,Utilities,Electric Utilities,1976-06-30,0001326160,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DD,DD,DuPont,Materials,Specialty Chemicals,2019-06-03,0001666700,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EMN,EMN,Eastman Chemical Company,Materials,Specialty Chemicals,1994-01-01,0000915389,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ETN,ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,1957-03-04,0001551182,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EBAY,EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,2002-07-22,0001065088,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ECL,ECL,Ecolab,Materials,Specialty Chemicals,1989-01-31,0000031462,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EIX,EIX,Edison International,Utilities,Electric Utilities,1957-03-04,0000827052,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EW,EW,Edwards Lifesciences,Health Care,Health Care Equipment,2011-04-01,0001099800,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EA,EA,Electronic Arts,Communication Services,Interactive Home Entertainment,2002-07-22,0000712515,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ELV,ELV,Elevance Health,Health Care,Managed Health Care,2002-07-25,0001156039,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EMR,EMR,Emerson Electric,Industrials,Electrical Components & Equipment,1965-03-31,0000032604,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ENPH,ENPH,Enphase Energy,Information Technology,Semiconductor Materials & Equipment,2021-01-07,0001463101,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ETR,ETR,Entergy,Utilities,Electric Utilities,1957-03-04,0000065984,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EOG,EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,2000-11-02,0000821189,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EPAM,EPAM,EPAM Systems,Information Technology,IT Consulting & Other Services,2021-12-14,0001352010,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EQT,EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,2022-10-03,0000033213,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EFX,EFX,Equifax,Industrials,Research & Consulting Services,1997-06-19,0000033185,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EQIX,EQIX,Equinix,Real Estate,Data Center REITs,2015-03-20,0001101239,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EQR,EQR,Equity Residential,Real Estate,Multi-Family Residential REITs,2001-12-03,0000906107,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ERIE,ERIE,Erie Indemnity,Financials,Insurance Brokers,2024-09-23,0000922621,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ESS,ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,2014-04-02,0000920522,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EL,EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,2006-01-05,0001001250,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EG,EG,Everest Group,Financials,Reinsurance,2017-06-19,0001095073,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EVRG,EVRG,Evergy,Utilities,Electric Utilities,2018-06-05,0001711269,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ES,ES,Eversource Energy,Utilities,Electric Utilities,2009-07-24,0000072741,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EXC,EXC,Exelon,Utilities,Electric Utilities,1957-03-04,0001109357,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EXE,EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,2025-03-24,0000895126,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EXPE,EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2007-10-02,0001324424,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EXPD,EXPD,Expeditors International,Industrials,Air Freight & Logistics,2007-10-10,0000746515,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+EXR,EXR,Extra Space Storage,Real Estate,Self-Storage REITs,2016-01-19,0001289490,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+XOM,XOM,ExxonMobil,Energy,Integrated Oil & Gas,1957-03-04,0000034088,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FFIV,FFIV,"F5, Inc.",Information Technology,Communications Equipment,2010-12-20,0001048695,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FDS,FDS,FactSet,Financials,Financial Exchanges & Data,2021-12-20,0001013237,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FICO,FICO,Fair Isaac,Information Technology,Application Software,2023-03-20,0000814547,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FAST,FAST,Fastenal,Industrials,Trading Companies & Distributors,2008-09-15,0000815556,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FRT,FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,2016-02-01,0000034903,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FDX,FDX,FedEx,Industrials,Air Freight & Logistics,1980-12-31,0001048911,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FIS,FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,2006-11-10,0001136893,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FITB,FITB,Fifth Third Bancorp,Financials,Regional Banks,1996-03-29,0000035527,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FSLR,FSLR,First Solar,Information Technology,Semiconductors,2022-12-19,0001274494,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FE,FE,FirstEnergy,Utilities,Electric Utilities,1997-11-28,0001031296,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FI,FI,Fiserv,Financials,Transaction & Payment Processing Services,2001-04-02,0000798354,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+F,F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,1957-03-04,0000037996,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FTNT,FTNT,Fortinet,Information Technology,Systems Software,2018-10-11,0001262039,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FTV,FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,2016-07-01,0001659166,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FOXA,FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,2019-03-19,0001754301,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FOX,FOX,Fox Corporation (Class B),Communication Services,Broadcasting,2019-03-19,0001754301,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+BEN,BEN,Franklin Resources,Financials,Asset Management & Custody Banks,1998-04-30,0000038777,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+FCX,FCX,Freeport-McMoRan,Materials,Copper,2011-07-01,0000831259,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GRMN,GRMN,Garmin,Consumer Discretionary,Consumer Electronics,2012-12-12,0001121788,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IT,IT,Gartner,Information Technology,IT Consulting & Other Services,2017-04-05,0000749251,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GE,GE,GE Aerospace,Industrials,Aerospace & Defense,1957-03-04,0000040545,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GEHC,GEHC,GE HealthCare,Health Care,Health Care Equipment,2023-01-04,0001932393,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GEV,GEV,GE Vernova,Industrials,Heavy Electrical Equipment,2024-04-02,0001996810,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GEN,GEN,Gen Digital,Information Technology,Systems Software,2003-03-25,0000849399,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GNRC,GNRC,Generac,Industrials,Electrical Components & Equipment,2021-03-22,0001474735,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GD,GD,General Dynamics,Industrials,Aerospace & Defense,1957-03-04,0000040533,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GIS,GIS,General Mills,Consumer Staples,Packaged Foods & Meats,1957-03-04,0000040704,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GM,GM,General Motors,Consumer Discretionary,Automobile Manufacturers,2013-06-06,0001467858,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GPC,GPC,Genuine Parts Company,Consumer Discretionary,Distributors,1973-12-31,0000040987,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GILD,GILD,Gilead Sciences,Health Care,Biotechnology,2004-07-01,0000882095,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GPN,GPN,Global Payments,Financials,Transaction & Payment Processing Services,2016-04-25,0001123360,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GL,GL,Globe Life,Financials,Life & Health Insurance,1989-04-30,0000320335,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GDDY,GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure,2024-06-24,0001609711,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GS,GS,Goldman Sachs,Financials,Investment Banking & Brokerage,2002-07-22,0000886982,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HAL,HAL,Halliburton,Energy,Oil & Gas Equipment & Services,1957-03-04,0000045012,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HIG,HIG,Hartford (The),Financials,Property & Casualty Insurance,1957-03-04,0000874766,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HAS,HAS,Hasbro,Consumer Discretionary,Leisure Products,1984-09-30,0000046080,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HCA,HCA,HCA Healthcare,Health Care,Health Care Facilities,2015-01-27,0000860730,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DOC,DOC,Healthpeak Properties,Real Estate,Health Care REITs,2008-03-31,0000765880,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HSIC,HSIC,Henry Schein,Health Care,Health Care Distributors,2015-03-17,0001000228,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HSY,HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,1957-03-04,0000047111,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HES,HES,Hess Corporation,Energy,Integrated Oil & Gas,1984-05-31,0000004447,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HPE,HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",2015-11-02,0001645590,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HLT,HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2017-06-19,0001585689,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HOLX,HOLX,Hologic,Health Care,Health Care Equipment,2016-03-30,0000859737,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HD,HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,1988-03-31,0000354950,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HON,HON,Honeywell,Industrials,Industrial Conglomerates,1957-03-04,0000773840,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HRL,HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,2009-03-04,0000048465,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HST,HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,2007-03-20,0001070750,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HWM,HWM,Howmet Aerospace,Industrials,Aerospace & Defense,2016-10-21,0000004281,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HPQ,HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",1974-12-31,0000047217,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HUBB,HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,2023-10-18,0000048898,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HUM,HUM,Humana,Health Care,Managed Health Care,2012-12-10,0000049071,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HBAN,HBAN,Huntington Bancshares,Financials,Regional Banks,1997-08-28,0000049196,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+HII,HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,2018-01-03,0001501585,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IBM,IBM,IBM,Information Technology,IT Consulting & Other Services,1957-03-04,0000051143,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IEX,IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,2019-08-09,0000832101,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IDXX,IDXX,Idexx Laboratories,Health Care,Health Care Equipment,2017-01-05,0000874716,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ITW,ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,1986-02-28,0000049826,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+INCY,INCY,Incyte,Health Care,Biotechnology,2017-02-28,0000879169,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IR,IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,2020-03-03,0001699150,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PODD,PODD,Insulet Corporation,Health Care,Health Care Equipment,2023-03-15,0001145197,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+INTC,INTC,Intel,Information Technology,Semiconductors,1976-12-31,0000050863,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ICE,ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data,2007-09-26,0001571949,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IFF,IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,1976-03-31,0000051253,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IP,IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,1957-03-04,0000051434,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IPG,IPG,Interpublic Group of Companies (The),Communication Services,Advertising,1992-10-01,0000051644,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+INTU,INTU,Intuit,Information Technology,Application Software,2000-12-05,0000896878,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ISRG,ISRG,Intuitive Surgical,Health Care,Health Care Equipment,2008-06-02,0001035267,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IVZ,IVZ,Invesco,Financials,Asset Management & Custody Banks,2008-08-21,0000914208,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+INVH,INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,2022-09-19,0001687229,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IQV,IQV,IQVIA,Health Care,Life Sciences Tools & Services,2017-08-29,0001478242,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+IRM,IRM,Iron Mountain,Real Estate,Other Specialized REITs,2009-01-06,0001020569,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+JBHT,JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,2015-07-01,0000728535,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+JBL,JBL,Jabil,Information Technology,Electronic Manufacturing Services,2023-12-18,0000898293,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+JKHY,JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,2018-11-13,0000779152,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+J,J,Jacobs Solutions,Industrials,Construction & Engineering,2007-10-26,0000052988,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+JNJ,JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,1973-06-30,0000200406,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+JCI,JCI,Johnson Controls,Industrials,Building Products,2010-08-27,0000833444,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+JPM,JPM,JPMorgan Chase,Financials,Diversified Banks,1975-06-30,0000019617,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+JNPR,JNPR,Juniper Networks,Information Technology,Communications Equipment,2006-06-02,0001043604,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+K,K,Kellanova,Consumer Staples,Packaged Foods & Meats,1989-09-11,0000055067,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KVUE,KVUE,Kenvue,Consumer Staples,Personal Care Products,2023-08-25,0001944048,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KDP,KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,2022-06-21,0001418135,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KEY,KEY,KeyCorp,Financials,Regional Banks,1994-03-01,0000091576,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KEYS,KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,2018-11-06,0001601046,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KMB,KMB,Kimberly-Clark,Consumer Staples,Household Products,1957-03-04,0000055785,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KIM,KIM,Kimco Realty,Real Estate,Retail REITs,2006-04-04,0000879101,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KMI,KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,2012-05-25,0001506307,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KKR,KKR,KKR & Co.,Financials,Asset Management & Custody Banks,2024-06-24,0001404912,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KLAC,KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,1997-09-30,0000319201,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KHC,KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,2015-07-06,0001637459,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+KR,KR,Kroger,Consumer Staples,Food Retail,1957-03-04,0000056873,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LHX,LHX,L3Harris,Industrials,Aerospace & Defense,2008-09-22,0000202058,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LH,LH,Labcorp,Health Care,Health Care Services,2004-11-01,0000920148,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LRCX,LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,2012-06-29,0000707549,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LW,LW,Lamb Weston,Consumer Staples,Packaged Foods & Meats,2018-12-03,0001679273,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LVS,LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,2019-10-03,0001300514,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LDOS,LDOS,Leidos,Industrials,Diversified Support Services,2019-08-09,0001336920,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LEN,LEN,Lennar,Consumer Discretionary,Homebuilding,2005-10-04,0000920760,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LII,LII,Lennox International,Industrials,Building Products,2024-12-23,0001069202,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LLY,LLY,Lilly (Eli),Health Care,Pharmaceuticals,1970-12-31,0000059478,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LIN,LIN,Linde plc,Materials,Industrial Gases,1992-07-01,0001707925,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LYV,LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,2019-12-23,0001335258,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LKQ,LKQ,LKQ Corporation,Consumer Discretionary,Distributors,2016-05-23,0001065696,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LMT,LMT,Lockheed Martin,Industrials,Aerospace & Defense,1957-03-04,0000936468,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+L,L,Loews Corporation,Financials,Multi-line Insurance,1995-05-31,0000060086,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LOW,LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,1984-02-29,0000060667,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LULU,LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2023-10-18,0001397187,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LYB,LYB,LyondellBasell,Materials,Specialty Chemicals,2012-09-05,0001489393,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MTB,MTB,M&T Bank,Financials,Regional Banks,2004-02-23,0000036270,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MPC,MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,2011-07-01,0001510295,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MKTX,MKTX,MarketAxess,Financials,Financial Exchanges & Data,2019-07-01,0001278021,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MAR,MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1998-05-29,0001048286,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MMC,MMC,Marsh McLennan,Financials,Insurance Brokers,1987-08-31,0000062709,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MLM,MLM,Martin Marietta Materials,Materials,Construction Materials,2014-07-02,0000916076,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MAS,MAS,Masco,Industrials,Building Products,1981-06-30,0000062996,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MA,MA,Mastercard,Financials,Transaction & Payment Processing Services,2008-07-18,0001141391,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MTCH,MTCH,Match Group,Communication Services,Interactive Media & Services,2021-09-20,0000891103,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MKC,MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,2003-03-20,0000063754,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MCD,MCD,McDonald's,Consumer Discretionary,Restaurants,1970-06-30,0000063908,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MCK,MCK,McKesson Corporation,Health Care,Health Care Distributors,1999-01-13,0000927653,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MDT,MDT,Medtronic,Health Care,Health Care Equipment,1986-10-31,0001613103,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MRK,MRK,Merck & Co.,Health Care,Pharmaceuticals,1957-03-04,0000310158,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+META,META,Meta Platforms,Communication Services,Interactive Media & Services,2013-12-23,0001326801,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MET,MET,MetLife,Financials,Life & Health Insurance,2000-12-11,0001099219,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MTD,MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,2016-09-06,0001037646,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MGM,MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,2017-07-26,0000789570,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MCHP,MCHP,Microchip Technology,Information Technology,Semiconductors,2007-09-07,0000827054,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MU,MU,Micron Technology,Information Technology,Semiconductors,1994-09-27,0000723125,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MSFT,MSFT,Microsoft,Information Technology,Systems Software,1994-06-01,0000789019,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MAA,MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,2016-12-02,0000912595,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MRNA,MRNA,Moderna,Health Care,Biotechnology,2021-07-21,0001682852,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MHK,MHK,Mohawk Industries,Consumer Discretionary,Home Furnishings,2013-12-23,0000851968,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MOH,MOH,Molina Healthcare,Health Care,Managed Health Care,2022-03-02,0001179929,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TAP,TAP,Molson Coors Beverage Company,Consumer Staples,Brewers,1976-06-30,0000024545,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MDLZ,MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,2012-10-02,0001103982,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MPWR,MPWR,Monolithic Power Systems,Information Technology,Semiconductors,2021-02-12,0001280452,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MNST,MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,2012-06-28,0000865752,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MCO,MCO,Moody's Corporation,Financials,Financial Exchanges & Data,1998-07-01,0001059556,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MS,MS,Morgan Stanley,Financials,Investment Banking & Brokerage,1993-07-29,0000895421,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MOS,MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,2011-09-26,0001285785,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MSI,MSI,Motorola Solutions,Information Technology,Communications Equipment,1957-03-04,0000068505,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+MSCI,MSCI,MSCI Inc.,Financials,Financial Exchanges & Data,2018-04-04,0001408198,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NDAQ,NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,2008-10-22,0001120193,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NTAP,NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals",1999-06-25,0001002047,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NFLX,NFLX,Netflix,Communication Services,Movies & Entertainment,2010-12-20,0001065280,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NEM,NEM,Newmont,Materials,Gold,1969-06-30,0001164727,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NWSA,NWSA,News Corp (Class A),Communication Services,Publishing,2013-08-01,0001564708,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NWS,NWS,News Corp (Class B),Communication Services,Publishing,2015-09-18,0001564708,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NEE,NEE,NextEra Energy,Utilities,Multi-Utilities,1976-06-30,0000753308,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NKE,NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1988-11-30,0000320187,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NI,NI,NiSource,Utilities,Multi-Utilities,2000-11-02,0001111711,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NDSN,NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,2022-02-15,0000072331,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NSC,NSC,Norfolk Southern,Industrials,Rail Transportation,1957-03-04,0000702165,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NTRS,NTRS,Northern Trust,Financials,Asset Management & Custody Banks,1998-01-30,0000073124,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NOC,NOC,Northrop Grumman,Industrials,Aerospace & Defense,1957-03-04,0001133421,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NCLH,NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2017-10-13,0001513761,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NRG,NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,2010-01-29,0001013871,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NUE,NUE,Nucor,Materials,Steel,1985-04-30,0000073309,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NVDA,NVDA,Nvidia,Information Technology,Semiconductors,2001-11-30,0001045810,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NVR,NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,2019-09-26,0000906163,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NXPI,NXPI,NXP Semiconductors,Information Technology,Semiconductors,2021-03-22,0001413447,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ORLY,ORLY,O’Reilly Automotive,Consumer Discretionary,Automotive Retail,2009-03-27,0000898173,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+OXY,OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,1957-03-04,0000797468,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ODFL,ODFL,Old Dominion,Industrials,Cargo Ground Transportation,2019-12-09,0000878927,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+OMC,OMC,Omnicom Group,Communication Services,Advertising,1997-12-31,0000029989,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ON,ON,ON Semiconductor,Information Technology,Semiconductors,2022-06-21,0001097864,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+OKE,OKE,Oneok,Energy,Oil & Gas Storage & Transportation,2010-03-15,0001039684,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ORCL,ORCL,Oracle Corporation,Information Technology,Application Software,1989-08-31,0001341439,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+OTIS,OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,2020-04-03,0001781335,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PCAR,PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,1980-12-31,0000075362,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PKG,PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,2017-07-26,0000075677,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PLTR,PLTR,Palantir Technologies,Information Technology,Internet Services & Infrastructure,2024-09-23,0001321655,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PANW,PANW,Palo Alto Networks,Information Technology,Systems Software,2023-06-20,0001327567,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PARA,PARA,Paramount Global,Communication Services,Movies & Entertainment,1994-09-30,0000813828,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PH,PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,1985-11-30,0000076334,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PAYX,PAYX,Paychex,Industrials,Human Resource & Employment Services,1998-10-01,0000723531,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PAYC,PAYC,Paycom,Industrials,Human Resource & Employment Services,2020-01-28,0001590955,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PYPL,PYPL,PayPal,Financials,Transaction & Payment Processing Services,2015-07-20,0001633917,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PNR,PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,2012-10-01,0000077360,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PEP,PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1957-03-04,0000077476,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PFE,PFE,Pfizer,Health Care,Pharmaceuticals,1957-03-04,0000078003,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PCG,PCG,PG&E Corporation,Utilities,Multi-Utilities,2022-10-03,0001004980,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PM,PM,Philip Morris International,Consumer Staples,Tobacco,2008-03-31,0001413329,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PSX,PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,2012-05-01,0001534701,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PNW,PNW,Pinnacle West Capital,Utilities,Multi-Utilities,1999-10-04,0000764622,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PNC,PNC,PNC Financial Services,Financials,Diversified Banks,1988-04-30,0000713676,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+POOL,POOL,Pool Corporation,Consumer Discretionary,Distributors,2020-10-07,0000945841,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PPG,PPG,PPG Industries,Materials,Specialty Chemicals,1957-03-04,0000079879,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PPL,PPL,PPL Corporation,Utilities,Electric Utilities,2001-10-01,0000922224,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PFG,PFG,Principal Financial Group,Financials,Life & Health Insurance,2002-07-22,0001126328,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PG,PG,Procter & Gamble,Consumer Staples,Personal Care Products,1957-03-04,0000080424,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PGR,PGR,Progressive Corporation,Financials,Property & Casualty Insurance,1997-08-04,0000080661,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PLD,PLD,Prologis,Real Estate,Industrial REITs,2003-07-17,0001045609,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PRU,PRU,Prudential Financial,Financials,Life & Health Insurance,2002-07-22,0001137774,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PEG,PEG,Public Service Enterprise Group,Utilities,Electric Utilities,1957-03-04,0000788784,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PTC,PTC,PTC Inc.,Information Technology,Application Software,2021-04-20,0000857005,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PSA,PSA,Public Storage,Real Estate,Self-Storage REITs,2005-08-19,0001393311,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PHM,PHM,PulteGroup,Consumer Discretionary,Homebuilding,1984-04-30,0000822416,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+PWR,PWR,Quanta Services,Industrials,Construction & Engineering,2009-07-01,0001050915,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+QCOM,QCOM,Qualcomm,Information Technology,Semiconductors,1999-07-22,0000804328,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DGX,DGX,Quest Diagnostics,Health Care,Health Care Services,2002-12-12,0001022079,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+RL,RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2007-02-02,0001037038,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+RJF,RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,2017-03-20,0000720005,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+RTX,RTX,RTX Corporation,Industrials,Aerospace & Defense,1957-03-04,0000101829,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+O,O,Realty Income,Real Estate,Retail REITs,2015-04-07,0000726728,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+REG,REG,Regency Centers,Real Estate,Retail REITs,2017-03-02,0000910606,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+REGN,REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,2013-05-01,0000872589,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+RF,RF,Regions Financial Corporation,Financials,Regional Banks,1998-08-28,0001281761,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+RSG,RSG,Republic Services,Industrials,Environmental & Facilities Services,2008-12-05,0001060391,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+RMD,RMD,ResMed,Health Care,Health Care Equipment,2017-07-26,0000943819,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+RVTY,RVTY,Revvity,Health Care,Health Care Equipment,1985-05-31,0000031791,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ROK,ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,2000-03-12,0001024478,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ROL,ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,2018-10-01,0000084839,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ROP,ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,2009-12-23,0000882835,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ROST,ROST,Ross Stores,Consumer Discretionary,Apparel Retail,2009-12-21,0000745732,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+RCL,RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2014-12-05,0000884887,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SPGI,SPGI,S&P Global,Financials,Financial Exchanges & Data,1957-03-04,0000064040,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+CRM,CRM,Salesforce,Information Technology,Application Software,2008-09-15,0001108524,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SBAC,SBAC,SBA Communications,Real Estate,Telecom Tower REITs,2017-09-01,0001034054,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SLB,SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,1957-03-04,0000087347,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+STX,STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",2012-07-02,0001137789,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SRE,SRE,Sempra,Utilities,Multi-Utilities,2017-03-17,0001032208,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+NOW,NOW,ServiceNow,Information Technology,Systems Software,2019-11-21,0001373715,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SHW,SHW,Sherwin-Williams,Materials,Specialty Chemicals,1964-06-30,0000089800,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SPG,SPG,Simon Property Group,Real Estate,Retail REITs,2002-06-26,0001063761,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SWKS,SWKS,Skyworks Solutions,Information Technology,Semiconductors,2015-03-12,0000004127,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SJM,SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,2008-11-06,0000091419,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SW,SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,2024-07-08,0002005951,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SNA,SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,1982-09-30,0000091440,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SOLV,SOLV,Solventum,Health Care,Health Care Technology,2024-04-01,0001964738,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SO,SO,Southern Company,Utilities,Electric Utilities,1957-03-04,0000092122,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+LUV,LUV,Southwest Airlines,Industrials,Passenger Airlines,1994-07-01,0000092380,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SWK,SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,1982-09-30,0000093556,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SBUX,SBUX,Starbucks,Consumer Discretionary,Restaurants,2000-06-07,0000829224,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+STT,STT,State Street Corporation,Financials,Asset Management & Custody Banks,2003-03-14,0000093751,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+STLD,STLD,Steel Dynamics,Materials,Steel,2022-12-22,0001022671,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+STE,STE,Steris,Health Care,Health Care Equipment,2019-12-23,0001757898,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SYK,SYK,Stryker Corporation,Health Care,Health Care Equipment,2000-12-12,0000310764,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SMCI,SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",2024-03-18,0001375365,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SYF,SYF,Synchrony Financial,Financials,Consumer Finance,2015-11-18,0001601712,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SNPS,SNPS,Synopsys,Information Technology,Application Software,2017-03-16,0000883241,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+SYY,SYY,Sysco,Consumer Staples,Food Distributors,1986-12-31,0000096021,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TMUS,TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,2019-07-15,0001283699,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TROW,TROW,T. Rowe Price,Financials,Asset Management & Custody Banks,2019-07-29,0001113169,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TTWO,TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,2018-03-19,0000946581,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TPR,TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2004-09-01,0001116132,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TRGP,TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,2022-10-12,0001389170,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TGT,TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,1976-12-31,0000027419,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TEL,TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,2011-10-17,0001385157,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TDY,TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,2020-06-22,0001094285,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TER,TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,2020-09-21,0000097210,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TSLA,TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,2020-12-21,0001318605,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TXN,TXN,Texas Instruments,Information Technology,Semiconductors,2001-03-12,0000097476,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TPL,TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,2024-11-26,0001811074,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TXT,TXT,Textron,Industrials,Aerospace & Defense,1978-12-31,0000217346,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TMO,TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,2004-08-03,0000097745,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TJX,TJX,TJX Companies,Consumer Discretionary,Apparel Retail,1985-09-30,0000109198,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TKO,TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,2025-03-24,0001973266,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TSCO,TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,2014-01-24,0000916365,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TT,TT,Trane Technologies,Industrials,Building Products,2010-11-17,0001466258,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TDG,TDG,TransDigm Group,Industrials,Aerospace & Defense,2016-06-03,0001260221,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TRV,TRV,Travelers Companies (The),Financials,Property & Casualty Insurance,2002-08-21,0000086312,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TRMB,TRMB,Trimble Inc.,Information Technology,Electronic Equipment & Instruments,2021-01-21,0000864749,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TFC,TFC,Truist Financial,Financials,Diversified Banks,1997-12-04,0000092230,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TYL,TYL,Tyler Technologies,Information Technology,Application Software,2020-06-22,0000860731,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+TSN,TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,2005-08-10,0000100493,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+USB,USB,U.S. Bancorp,Financials,Diversified Banks,1999-11-01,0000036104,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+UBER,UBER,Uber,Industrials,Passenger Ground Transportation,2023-12-18,0001543151,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+UDR,UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,2016-03-07,0000074208,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ULTA,ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,2016-04-18,0001403568,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+UNP,UNP,Union Pacific Corporation,Industrials,Rail Transportation,1957-03-04,0000100885,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+UAL,UAL,United Airlines Holdings,Industrials,Passenger Airlines,2015-09-03,0000100517,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+UPS,UPS,United Parcel Service,Industrials,Air Freight & Logistics,2002-07-22,0001090727,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+URI,URI,United Rentals,Industrials,Trading Companies & Distributors,2014-09-20,0001067701,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+UNH,UNH,UnitedHealth Group,Health Care,Managed Health Care,1994-07-01,0000731766,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+UHS,UHS,Universal Health Services,Health Care,Health Care Facilities,2014-09-20,0000352915,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VLO,VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,2002-12-20,0001035002,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VTR,VTR,Ventas,Real Estate,Health Care REITs,2009-03-04,0000740260,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VLTO,VLTO,Veralto,Industrials,Environmental & Facilities Services,2023-10-02,0001967680,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VRSN,VRSN,Verisign,Information Technology,Internet Services & Infrastructure,2006-02-01,0001014473,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VRSK,VRSK,Verisk Analytics,Industrials,Research & Consulting Services,2015-10-08,0001442145,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VZ,VZ,Verizon,Communication Services,Integrated Telecommunication Services,1983-11-30,0000732712,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VRTX,VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,2013-09-23,0000875320,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VTRS,VTRS,Viatris,Health Care,Pharmaceuticals,2004-04-23,0001792044,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VICI,VICI,Vici Properties,Real Estate,Hotel & Resort REITs,2022-06-08,0001705696,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+V,V,Visa Inc.,Financials,Transaction & Payment Processing Services,2009-12-21,0001403161,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VST,VST,Vistra Corp.,Utilities,Electric Utilities,2024-05-08,0001692819,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+VMC,VMC,Vulcan Materials Company,Materials,Construction Materials,1999-06-30,0001396009,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WRB,WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,2019-12-05,0000011544,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+GWW,GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,1981-06-30,0000277135,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WAB,WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,2019-02-27,0000943452,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WBA,WBA,Walgreens Boots Alliance,Consumer Staples,Drug Retail,1979-12-31,0001618921,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WMT,WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,1982-08-31,0000104169,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+DIS,DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,1976-06-30,0001744489,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WBD,WBD,Warner Bros. Discovery,Communication Services,Broadcasting,2022-04-11,0001437107,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WM,WM,Waste Management,Industrials,Environmental & Facilities Services,1998-08-31,0000823768,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WAT,WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,2002-01-02,0001000697,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WEC,WEC,WEC Energy Group,Utilities,Electric Utilities,2008-10-31,0000783325,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WFC,WFC,Wells Fargo,Financials,Diversified Banks,1976-06-30,0000072971,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WELL,WELL,Welltower,Real Estate,Health Care REITs,2009-01-30,0000766704,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WST,WST,West Pharmaceutical Services,Health Care,Health Care Supplies,2020-05-22,0000105770,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WDC,WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",2009-07-01,0000106040,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WY,WY,Weyerhaeuser,Real Estate,Timber REITs,1979-10-01,0000106535,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WSM,WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Other Specialty Retail,2025-03-24,0000719955,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WMB,WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,1975-03-31,0000107263,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WTW,WTW,Willis Towers Watson,Financials,Insurance Brokers,2016-01-05,0001140536,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WDAY,WDAY,"Workday, Inc.",Information Technology,Application Software,2024-12-23,0001327811,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+WYNN,WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,2008-11-14,0001174922,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+XEL,XEL,Xcel Energy,Utilities,Multi-Utilities,1957-03-04,0000072903,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+XYL,XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,2011-11-01,0001524472,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+YUM,YUM,Yum! Brands,Consumer Discretionary,Restaurants,1997-10-06,0001041061,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ZBRA,ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,2019-12-23,0000877212,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ZBH,ZBH,Zimmer Biomet,Health Care,Health Care Equipment,2001-08-07,0001136869,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55
+ZTS,ZTS,Zoetis,Health Care,Pharmaceuticals,2013-06-21,0001555280,https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&oldid=1283349047,2026-12-08 06:55

@@ -49,6 +49,8 @@ V0_TICKERS = ["AAPL", "NKE", "BBY", "TGT", "COST", "CAT", "TSLA", "MSFT", "JNJ",
 #   Tickers use "-" for share classes (BRK.B -> BRK-B), as SEC and Yahoo do.
 # ----------------------------------------------------------------------------
 SAMPLE = os.environ.get("SAMPLE", "sp500")
+if SAMPLE not in ("sp500", "v0"):
+    raise ValueError(f"SAMPLE must be 'sp500' or 'v0', not {SAMPLE!r}")
 SP500_WIKI_REVID = 1283349047          # "List of S&P 500 companies", saved 2025-03-31 23:44 UTC
 SP500_CSV = Path(__file__).resolve().parent.parent / "data" / "processed" / "sp500_constituents_2025-03.csv"
 
@@ -59,7 +61,14 @@ if SAMPLE == "sp500" and SP500_CSV.exists():
     TICKERS = [r["ticker"] for r in _rows]
     PIT_CIK = {r["ticker"]: r["cik"] for r in _rows}
     PIT_CIK_SOURCE = f"Wikipedia S&P 500 list, revision {SP500_WIKI_REVID} (2025-03-31)"
-else:                                  # v0 pilot (also used by 00_build_sample before the list exists)
+elif SAMPLE == "sp500" and not os.environ.get("BUILDING_SAMPLE"):
+    # Fail loudly. Falling back to the 10 pilot firms here once produced pilot
+    # results from a run that was meant to be the full sample (specs_tried.md, v1).
+    raise FileNotFoundError(
+        f"SAMPLE=sp500 but {SP500_CSV} does not exist. Run code/00_build_sample.ipynb "
+        "first (python run_all.py does this), or set SAMPLE=v0 for the 10-firm pilot."
+    )
+else:                                  # v0 pilot, or 00_build_sample building the list
     TICKERS = V0_TICKERS
     PIT_CIK, PIT_CIK_SOURCE = {}, ""
 MARKET = "SPY"  # benchmark for the market model

@@ -91,3 +91,31 @@ Responds to instructor audit findings A2, A3 and A4. **Decided before any full-s
 - LLM exposure score with a written rubric, on name-masked text; compare it with the keyword score on the hand-labeled sample.
 - Industry-adjusted returns (firm minus its FF12 portfolio) as an extra robustness outcome.
 - Second event: the Apr 9, 2025 pause.
+
+## v1 results: full S&P 500 sample (Dec 8, 2026)
+
+Settings exactly as logged in v1 above, with the primary outcome fixed in v0c (Nov 30) before this run. Run in Colab with `SAMPLE=sp500 python run_all.py`; about 37 minutes.
+
+**Sample**
+- 503 members in the pinned list (revision 1283349047; 500 distinct CIKs).
+- **483 firms in the final dataset**; 473 in model (4), where 10 firms lack at least one control.
+- 20 firms dropped at `02_download_prices`, all with "no price data from yfinance" (`data/processed/download_problems.csv`): AES, ANSS, AVB, BK, CTRA, DAY, DFS, EA, EQR, FI, HES, HOLX, IPG, JNPR, K, KVUE, MMC, TECH, WBA, WBD. Some were acquired or taken private after March 2025 (e.g. ANSS, DFS, HES, JNPR, WBA), so Yahoo no longer serves their history. That is survivorship loss we have not fixed. Others on the list may be temporary yfinance failures; **not yet rechecked**.
+
+**Results** (`outputs/regression_table.csv`; HC1 standard errors; coefficient = percentage points of CAR[0,+1] per 1 SD of tariff_score)
+
+| Outcome | Model | n | Coef. (pp) | SE | p | R² |
+|---|---|---|---|---|---|---|
+| **vcar_0_1 (primary)** | (2) score only | 483 | +0.53 | 0.23 | 0.023 | 0.011 |
+| | (3) score + industry | 483 | +0.27 | 0.24 | 0.264 | 0.267 |
+| | (4) score + industry + controls | 473 | +0.21 | 0.24 | 0.378 | 0.311 |
+| car_0_1 (OLS market model) | (2) / (3) / (4) | 483 / 483 / 473 | +0.58 / +0.29 / +0.21 | 0.24 / 0.25 / 0.24 | 0.016 / 0.247 / 0.381 | |
+| mktadj_0_1 (market-adjusted) | (2) / (3) / (4) | 483 / 483 / 473 | −0.03 / −0.21 / −0.13 | 0.31 / 0.32 / 0.30 | 0.931 / 0.518 / 0.663 | |
+
+Industry alone (model 1) explains 26% of the cross-section of `vcar_0_1`. Correlation of tariff_score with the outcome: 0.105 (vcar), 0.111 (OLS CAR), −0.004 (market-adjusted).
+
+**Reading**
+- **No evidence of a firm-level tariff-exposure effect.** The only significant coefficient is the score-only model. Within industries it halves and is no longer significant, so it reflects which industries had high scores, not exposure differences between firms.
+- **Opposite sign to the 10-firm pilot** (about −2.8 pp, n = 10). As v0b warned, the pilot estimate was noise.
+- **The market-adjusted measure shows nothing**, so even the small score-only estimate depends on the beta adjustment.
+
+**Process note (not a specification).** An earlier Colab attempt the same night ran on the 10 pilot firms: `config.py` silently fell back to `V0_TICKERS` because `data/processed/sp500_constituents_2025-03.csv` did not exist yet. Its output was discarded. `config.py` now raises an error in that case (`00_build_sample` sets `BUILDING_SAMPLE=1` so it can still run first), and an unknown `SAMPLE` value is also an error. The per-notebook timeout in `run_all.py` went from 1800 s to 7200 s for the ~500-firm downloads.

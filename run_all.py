@@ -22,7 +22,7 @@ for nb in NOTEBOOKS:
     print(f"Running {nb.name} ...", flush=True)
     result = subprocess.run(
         [sys.executable, "-m", "nbconvert", "--to", "notebook", "--execute", "--inplace",
-         "--ExecutePreprocessor.timeout=1800", str(nb)],
+         "--ExecutePreprocessor.timeout=7200", str(nb)],
     )
     if result.returncode != 0:
         print("\n" + "!" * 70)
