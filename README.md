@@ -2,7 +2,7 @@
 
 **FIN 331, Lehigh University · Team 1:** Brett Leeper, Becker Reiner, Fernando Flores-Flores
 
-**Dashboard:** `streamlit run app.py` (see *How to run it*; not deployed yet)  
+**Dashboard:** [team1-liberation-day.streamlit.app](https://team1-liberation-day.streamlit.app/) (or run it locally: `streamlit run app.py`)  
 **Presentation:** [`docs/presentation.pptx`](docs/presentation.pptx)  
 **Proposal:** [`PROPOSAL.md`](PROPOSAL.md) · **Status:** [`STATUS.md`](STATUS.md) · **Every specification we ran:** [`specs_tried.md`](specs_tried.md) · **Audits and our responses:** [`audits/`](audits/)
 
