@@ -50,7 +50,7 @@ def load():
     df = pd.read_csv(FINAL_CSV)
     df["industry"] = df["ff12_industry"].map(FF12_NAMES).fillna(df["ff12_industry"])
     df["size_tier"] = pd.qcut(df["market_cap_musd"].rank(method="first"), 3,
-                              labels=["Small", "Mid", "Large"]).astype(str)
+                              labels=["Small", "Mid", "Large"]).astype(str).replace("nan", "Unknown")
     ar = pd.read_csv(AR_CSV) if AR_CSV.exists() else None
     log = pd.read_csv(LOG_CSV) if LOG_CSV.exists() else None
     return df, ar, log
@@ -143,7 +143,8 @@ with tab_results:
     window_label = f2.selectbox("Return window", list(WINDOWS))
     industries = sorted(df["industry"].unique())
     pick_ind = f3.multiselect("Industry", industries, default=industries)
-    pick_size = f4.multiselect("Size (within sample)", ["Small", "Mid", "Large"], default=["Small", "Mid", "Large"])
+    tiers = [t for t in ["Small", "Mid", "Large", "Unknown"] if t in set(df["size_tier"])]
+    pick_size = f4.multiselect("Size (within sample)", tiers, default=tiers)
 
     xcol, ycol = SCORES[score_label], WINDOWS[window_label]
     d = df[df["industry"].isin(pick_ind) & df["size_tier"].isin(pick_size)].copy()
@@ -160,8 +161,10 @@ with tab_results:
             fig.add_trace(go.Scatter(x=xs, y=intercept + slope * xs, mode="lines", name="Best-fit line",
                                      line=dict(color=GRAY, width=2, dash="dash"), hoverinfo="skip"))
         fig.add_trace(go.Scatter(
-            x=d[xcol], y=d["y_pct"], mode="markers+text", text=d["ticker"], textposition="top center",
-            marker=dict(size=12, color=BLUE, line=dict(color="white", width=2)), name="Firm",
+            x=d[xcol], y=d["y_pct"], mode="markers+text" if len(d) <= 30 else "markers", text=d["ticker"],
+            textposition="top center",
+            marker=dict(size=12 if len(d) <= 30 else 7, color=BLUE, opacity=0.85,
+                        line=dict(color="white", width=1)), name="Firm",
             customdata=np.stack([d["company"], d["industry"], d["market_cap_musd"] / 1000], axis=-1),
             hovertemplate="<b>%{text}</b> · %{customdata[0]}<br>%{customdata[1]}<br>"
                           f"{score_label}: " + "%{x:.2f}<br>" + f"{window_label.split(':')[0]}: " + "%{y:.2f}%<br>"
