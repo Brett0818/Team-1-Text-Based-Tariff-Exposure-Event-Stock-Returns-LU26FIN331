@@ -1,4 +1,4 @@
 outcome,role,corr_with_tariff_score,n
-vcar_0_1,primary,0.10539098379129605,483
-car_0_1,robustness,0.11053288583754296,483
-mktadj_0_1,robustness,-0.004375639679419868,483
+vcar_0_1,primary,0.10976688944332216,479
+car_0_1,robustness,0.11582736913082951,479
+mktadj_0_1,robustness,-0.0033563790218881693,479

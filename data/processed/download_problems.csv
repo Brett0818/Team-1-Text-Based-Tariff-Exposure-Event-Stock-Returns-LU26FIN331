@@ -19,3 +19,7 @@ MMC,02_prices,no price data from yfinance
 TECH,02_prices,no price data from yfinance
 WBA,02_prices,no price data from yfinance
 WBD,02_prices,no price data from yfinance
+PARA,04_car,"excluded: Yahoo's PARA series is not Paramount Global's own history (v1: implied market cap $142 trillion, 11.7% daily pre-event volatility; ticker likely changed after the 2025 Paramount-Skydance merger)"
+FOX,04_car,second share class of CIK 0001754301; kept FOXA (higher median dollar volume)
+GOOG,04_car,second share class of CIK 0001652044; kept GOOGL (higher median dollar volume)
+NWS,04_car,second share class of CIK 0001564708; kept NWSA (higher median dollar volume)

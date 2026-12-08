@@ -2,7 +2,7 @@
 
 Every specification we have run, including the ones we changed or dropped. The newest run is at the bottom. Settings live in `code/config.py`. Each "run" means `python run_all.py` from scratch.
 
-**Count so far:** 4 runs (v0a, v0b, v0c, v1); v1b is logged below and not yet run. The exposure measure has 2 versions (keyword dictionary v1; v2 in v0c removes patent boilerplate and adds a supply-side China score). There are 3 event windows, each measured 3 ways: Vasicek market model (primary since v0c), OLS market model, and market-adjusted. None of these choices was made by looking at which one gave a "better" correlation.
+**Count so far:** 5 runs (v0a, v0b, v0c, v1, v1b). The exposure measure has 2 versions (keyword dictionary v1; v2 in v0c removes patent boilerplate and adds a supply-side China score). There are 3 event windows, each measured 3 ways: Vasicek market model (primary since v0c), OLS market model, and market-adjusted. None of these choices was made by looking at which one gave a "better" correlation.
 
 ---
 
@@ -127,7 +127,25 @@ Problems found in the v1 output (not in its regression results). None of these r
 
 **Expected sample:** 500 distinct firms in the list, minus PARA, minus firms Yahoo still can't serve. Every drop is logged with a reason in `outputs/sample_log.csv`.
 
-**Results:** *(fill in after the rerun: n, which of the 20 v1 drops were recovered, and the main-test table in the same format as v1)*
+**Results** (run Dec 8, 2026, Colab, `SAMPLE=sp500 python run_all.py` from a fresh clone of `full-sample` with this commit applied; all seven notebooks ran and every check passed, including the new plausibility screen):
+
+**Sample**
+- **479 firms** in the final dataset (v1: 483); 470 in model (4). Removed compared with v1: PARA (excluded, see above) and GOOG, FOX and NWS (second share classes; GOOGL, FOXA and NWSA kept, by dollar volume). Largest market cap is now $3.38 trillion (AAPL); highest pre-event daily volatility 7.3%.
+- **The per-ticker retries recovered none of the 20 firms.** A direct check afterwards (`yf.download` one ticker at a time, Mar–Apr 2025) returned "Data doesn't exist" for BK, AVB, EQR, TECH and EA, while AAPL downloaded normally. So this is a gap in Yahoo's coverage, not throttling: **the guess above that these were download failures was wrong.** The 20 firms stay out and are logged in `outputs/sample_log.csv`. Recovering them needs another price source (e.g. CRSP through WRDS). Some of them were acquired after March 2025, so the loss is not random.
+
+**Results** (`outputs/regression_table.csv`; HC1 standard errors; coefficient = percentage points of CAR[0,+1] per 1 SD of tariff_score)
+
+| Outcome | Model | n | Coef. (pp) | SE | p | R² |
+|---|---|---|---|---|---|---|
+| **vcar_0_1 (primary)** | (2) score only | 479 | +0.55 | 0.23 | 0.019 | 0.012 |
+| | (3) score + industry | 479 | +0.29 | 0.24 | 0.239 | 0.270 |
+| | (4) score + industry + controls | 470 | +0.23 | 0.24 | 0.337 | 0.305 |
+| car_0_1 (OLS market model) | (2) / (3) / (4) | 479 / 479 / 470 | +0.61 / +0.30 / +0.23 | 0.24 / 0.25 / 0.24 | 0.012 / 0.227 / 0.340 | |
+| mktadj_0_1 (market-adjusted) | (2) / (3) / (4) | 479 / 479 / 470 | −0.02 / −0.21 / −0.13 | 0.31 / 0.32 / 0.29 | 0.947 / 0.520 / 0.648 | |
+
+Industry alone (model 1) explains 27% of the cross-section of `vcar_0_1`. Correlation of tariff_score with the outcome: 0.110 (vcar), 0.116 (OLS CAR), −0.003 (market-adjusted).
+
+**Reading:** the same as v1. The data fixes moved every coefficient by 0.03 pp or less. The score is only significant without industry controls; within industries there is no evidence of a firm-level tariff-exposure effect, and the market-adjusted measure shows nothing at all.
 
 ---
 
